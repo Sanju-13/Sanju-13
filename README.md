@@ -56,6 +56,9 @@
   <a href="https://github.com/Sanju-13">
     <img src="https://img.shields.io/badge/GitHub-36D1DC?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://www.linkedin.com/in/sanjusri">
+    <img src="https://img.shields.io/badge/LinkedIn-5B86E5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -90,4 +93,3 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B86E5,100:36D1DC&height=120&section=footer"/>
 </div>
-
